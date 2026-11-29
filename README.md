@@ -20,6 +20,10 @@ An independent study that began with NumPy implementations of OLS and logistic r
 
 [Technical report](https://github.com/Mrad-MedAziz/numerical-optimization-ml/blob/main/docs/separable-data.pdf)
 
+### [Penalty-kick direction: how much should a player's own history count?](https://github.com/Mrad-MedAziz/penalty-direction-prediction)
+
+A pre-specified study of 485 penalties from StatsBomb open data. It blends each player's record with the population distribution, with the blend strength chosen only from earlier kicks. The result is inconclusive: the log-loss difference against the population baseline is +0.0016, with a player-cluster 95% interval of [-0.0057, +0.0103]. Python, 62 tests, reproducible reports.
+
 ### [Baseball salary modelling](https://github.com/Mrad-MedAziz/Baseball-salary-econometrics)
 
 A three-person supervised course project at Sorbonne Université, examining associations between performance, career duration, and salary for 263 baseball hitters. **Grade: 95/100.**
