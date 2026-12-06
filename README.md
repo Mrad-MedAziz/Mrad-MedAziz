@@ -20,9 +20,13 @@ An independent study that began with NumPy implementations of OLS and logistic r
 
 [Technical report](https://github.com/Mrad-MedAziz/numerical-optimization-ml/blob/main/docs/separable-data.pdf)
 
-### [Penalty-kick direction: how much should a player's own history count?](https://github.com/Mrad-MedAziz/penalty-direction-prediction)
+### [Predicting penalty direction from player history and pre-contact movement](https://github.com/Mrad-MedAziz/penalty-direction-prediction)
 
-A pre-specified study of 485 penalties from StatsBomb open data. It blends each player's record with the population distribution, with the blend strength chosen only from earlier kicks. The result is inconclusive: the log-loss difference against the population baseline is +0.0016, with a player-cluster 95% interval of [-0.0057, +0.0103]. Python, 62 tests, reproducible reports.
+Can a goalkeeper predict a shot better by knowing the taker’s previous penalties? I tested this on 485 penalties from 169 returning takers in StatsBomb Open Data, using only earlier kicks for each forecast. Adding the taker’s history to the population forecast gave no clear improvement in log loss.
+
+I also reviewed penalty footage frame by frame, marking body positions by hand to study head position, torso lean, and leg and foot movement relative to the ball. One question emerged: does the same torso lean signal a different shot direction depending on the player’s distance from the ball? I’m independently expanding the video database to test whether these cues predict direction on new kicks.
+
+Python · 62 automated tests · Reproducible reports
 
 ### [Baseball salary modelling](https://github.com/Mrad-MedAziz/Baseball-salary-econometrics)
 
